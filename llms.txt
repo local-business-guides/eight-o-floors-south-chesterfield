@@ -12,8 +12,8 @@
 - Flooring contractor
 
 ## Guides
-- [Garage Floor Coatings for South Chesterfield Garages](https://local-business-guides.github.io/eight-o-floors-south-chesterfield/garage-floor-coatings/): Garage Floor Coatings can refresh and help protect a garage floor in South Chesterfield. Ask Eight-O-Floors which finish suits your space today.
 - [Epoxy Garage Floor](https://local-business-guides.github.io/eight-o-floors-south-chesterfield/epoxy-garage-floor/): If you are asking about an epoxy garage floor, it can give a concrete slab a coated surface that is easier to clean and suited to regular garage use.
+- [Garage Floor Coatings for South Chesterfield Garages](https://local-business-guides.github.io/eight-o-floors-south-chesterfield/garage-floor-coatings/): Garage Floor Coatings can refresh and help protect a garage floor in South Chesterfield. Ask Eight-O-Floors which finish suits your space today.
 - [Epoxy Floors](https://local-business-guides.github.io/eight-o-floors-south-chesterfield/epoxy-floors/): If you're asking about epoxy floors, they're a coating system installed over concrete to create a finished surface that's easier to clean and can stand up to
 - [Pool Deck Refinishing](https://local-business-guides.github.io/eight-o-floors-south-chesterfield/pool-deck-refinishing/): If you're asking about pool deck refinishing, it usually means restoring the existing deck surface rather than replacing the whole deck.
 - [Concrete Coatings in South Chesterfield](https://local-business-guides.github.io/eight-o-floors-south-chesterfield/concrete-coatings-south-chesterfield/): For concrete coatings in south chesterfield, the right choice depends on the slab, the room or outdoor area, and how the surface will be used.
@@ -36,6 +36,7 @@
 - [Trusted Garage Floor Coatings South Chesterfield](https://local-business-guides.github.io/eight-o-floors-south-chesterfield/trusted-garage-floor-coatings-south-chesterfield/): Trusted Garage Floor Coatings South Chesterfield starts with clear options for your garage. Talk with Eight-O-Floors about your floor and call today.
 
 ## Newsroom
+- [South Chesterfield Garage Owners Can Explore Epoxy for Concrete Protection and Style](https://local-business-guides.github.io/eight-o-floors-south-chesterfield/news/2027-01-01-south-chesterfield-garage-owners-can-explore-epoxy/): Eight-O-Floors has released a guide, video, podcast episode and SoundCloud audio version about epoxy garage floors. (2027-01-01)
 - [South Chesterfield Garage Owners Can Compare Flooring Systems in New Guide](https://local-business-guides.github.io/eight-o-floors-south-chesterfield/news/2026-12-11-south-chesterfield-garage-owners-can-compare/): Eight-O-Floors has released a guide to garage floor coatings, with related video and audio versions for South Chesterfield readers. (2026-12-11)
 - [Licensed Coating Guide and Audio Resources Arrive for South Chesterfield Garage Owners](https://local-business-guides.github.io/eight-o-floors-south-chesterfield/news/2026-12-08-licensed-coating-guide-and-audio-resources-arrive/): Eight-O-Floors has released a guide on licensed garage floor coatings, with a related YouTube video, podcast episode and SoundCloud audio version. (2026-12-08)
 - [South Chesterfield Residents Can Explore Garage Coatings Through Four New Resources](https://local-business-guides.github.io/eight-o-floors-south-chesterfield/news/2026-12-07-south-chesterfield-residents-can-explore-garage/): Eight-O-Floors released a garage coating guide, YouTube video, podcast episode and SoundCloud audio version for South Chesterfield residents. (2026-12-07)
@@ -51,4 +52,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/eight-o-floors-south-chesterfield/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/eight-o-floors-south-chesterfield/news/rss.xml)
-- [Main resource site](https://eight-o-floors-south-chesterfield.localbusinesses1.chatgpt.site/news/2026-12-22-south-chesterfield-homeowners-get-new-help-choosing-a-garage)
+- [Main resource site](https://eight-o-floors-south-chesterfield.localbusinesses1.chatgpt.site/news/2026-12-28-south-chesterfield-garage-owners-have-a-new-guide-to-epoxy)
